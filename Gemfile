@@ -1,11 +1,11 @@
 source 'https://rubygems.org'
 
-gem 'coffee-rails', '~> 3.2.1'
+gem 'coffee-rails', '~> 5.0.0'
 gem 'devise'
 gem 'heroku'
 gem 'jquery-rails'
 gem 'pg'
-gem 'rails', '3.2.8'
+gem 'rails', '8.1.3'
 gem 'thin'
 
 group :assets do
